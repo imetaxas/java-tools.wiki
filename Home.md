@@ -8,3 +8,11 @@ Welcome to the java-tools wiki!
 
 ### Reflection
 * http://tutorials.jenkov.com/java-reflection/index.html
+
+### Java8 Streams
+
+`private <T, S> List<S> apply(List<T> input, Function<T, S> function) {`
+    `return input.stream().map(function).collect(Collectors.toList());`
+`}`
+
+`assertThat(apply(documents, Document::getPartner), containsInAnyOrder("doc1", "doc2", "doc3"));`
