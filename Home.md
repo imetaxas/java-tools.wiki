@@ -5,3 +5,6 @@ Welcome to the java-tools wiki!
 ### Class loading and reloading: http://tutorials.jenkov.com/java-reflection/dynamic-class-loading-reloading.html
 
 ### Update README with the method names
+
+### Reflection
+* http://tutorials.jenkov.com/java-reflection/index.html
