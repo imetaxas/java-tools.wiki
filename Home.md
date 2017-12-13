@@ -16,3 +16,6 @@ Welcome to the java-tools wiki!
 `}`
 
 `assertThat(apply(documents, Document::getPartner), containsInAnyOrder("doc1", "doc2", "doc3"));`
+
+### Lambda Type References
+https://github.com/benjiman/lambda-type-references
