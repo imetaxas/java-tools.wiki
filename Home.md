@@ -2,6 +2,8 @@ Welcome to the java-tools wiki!
 
 ## New Feature Ideas
 
+### https://github.com/iluwatar/java-snippets
+
 ### https://github.com/bbejeck/Java-8/tree/master/src/test/java/bbejeck
 
 ### Class loading and reloading: http://tutorials.jenkov.com/java-reflection/dynamic-class-loading-reloading.html
