@@ -2,6 +2,8 @@ Welcome to the java-tools wiki!
 
 ## New Feature Ideas
 
+### https://github.com/dopoljak/iLiriumUtils/tree/master/src/com/iLirium/utils
+
 ### https://github.com/iluwatar/java-snippets
 
 ### https://github.com/bbejeck/Java-8/tree/master/src/test/java/bbejeck
